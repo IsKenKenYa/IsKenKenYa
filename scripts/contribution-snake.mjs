@@ -7,15 +7,20 @@ const stepMs = 66;
 const palette = ['#303458', '#6865c5', '#a58cff', '#6ecff7', '#77f5d1'];
 
 async function calendar() {
-  // Locally the public calendar is also available without an API token.
-  if (!process.env.GITHUB_TOKEN) {
+  // Match what visitors see. The Actions token can see a slightly different
+  // calendar, so use the API only if the public page or its markup changes.
+  try {
     const page = await fetch(`https://github.com/users/${owner}/contributions`, {
       signal: AbortSignal.timeout(30000),
     });
     if (!page.ok) throw new Error(`Calendar HTTP ${page.status}`);
     const html = await page.text();
-    return Array.from(html.matchAll(/<td\b[^>]*data-date="([\d-]+)"[^>]*data-level="(\d)"/g),
+    const days = Array.from(html.matchAll(/<td\b[^>]*data-date="([\d-]+)"[^>]*data-level="(\d)"/g),
       ([, date, level]) => ({ date, level: Number(level) }));
+    return grid(days);
+  } catch (error) {
+    if (!process.env.GITHUB_TOKEN) throw error;
+    console.warn('Falling back to the GitHub API:', error.message);
   }
 
   const query = `query($login: String!) {
@@ -35,8 +40,8 @@ async function calendar() {
   const { data, errors } = await response.json();
   if (errors?.length) throw new Error(errors[0].message);
   const levels = ['NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE', 'THIRD_QUARTILE', 'FOURTH_QUARTILE'];
-  return data.user.contributionsCollection.contributionCalendar.weeks.flatMap(week =>
-    week.contributionDays.map(day => ({ date: day.date, level: levels.indexOf(day.contributionLevel) })));
+  return grid(data.user.contributionsCollection.contributionCalendar.weeks.flatMap(week =>
+    week.contributionDays.map(day => ({ date: day.date, level: levels.indexOf(day.contributionLevel) }))));
 }
 
 function grid(days) {
@@ -202,6 +207,6 @@ function draw(board) {
 `;
 }
 
-const board = grid(await calendar());
+const board = await calendar();
 await writeFile('assets/stats/snake.svg', draw(board));
 console.log(`${board.cells.length} days, ${board.cells.filter(c => c.level).length} active days`);
