@@ -13,6 +13,12 @@
 
 我在福州做全栈开发，最近在打磨 **KenFutWiki**，让 AI 助手能和团队一起维护文档。工作中主要用 **TypeScript、React 和 Node.js**，参与了两款商业 AI 创作平台的研发与上线。
 
+<p align="center">
+  <a href="https://iskenkenya.github.io/resume/#skills" title="查看简历中的核心技能"><img src="./assets/tech/web.svg" width="252" alt="Web 前端 · TypeScript、React、Next.js、Vue.js"></a>
+  <a href="https://iskenkenya.github.io/resume/#skills" title="查看简历中的核心技能"><img src="./assets/tech/backend.svg" width="252" alt="后端与部署 · Node.js、Go、PostgreSQL、Docker"></a>
+  <a href="https://iskenkenya.github.io/resume/#skills" title="查看简历中的核心技能"><img src="./assets/tech/native.svg" width="252" alt="跨平台与原生 · Dart、Flutter、Rust、Swift"></a>
+</p>
+
 ## 开源作品
 
 **[<img align="left" src="./assets/wiki.svg" width="64" alt="">KenFutWiki](https://github.com/IsKenKenYa/KenFutWiki) · AI 知识库**<br>
