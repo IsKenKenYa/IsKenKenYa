@@ -39,7 +39,7 @@ Windows 和 Mac 可以互相远程控制，也能传输文件、串流游戏。<
 
 **更多开源项目**　[Commory · Android 通信记录本地备份](https://github.com/IsKenKenYa/Commory) · [KenKenSkills · AI 开发技能中文合集](https://github.com/IsKenKenYa/skills)
 
-## GitHub 统计
+## GitHub 统计<a href="https://hits.sh/github.com/IsKenKenYa/" title="查看每日浏览趋势"><img align="right" height="26" src="https://hits.sh/github.com/IsKenKenYa.svg?style=flat&amp;label=%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88&amp;labelColor=202044&amp;color=6850A7&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iIzg4ZWZlNiIgZD0iTTUgM2g2djJoM3YyaDJ2MmgtMnYyaC0zdjJINXYtMkgyVjlIMFY3aDJWNWgzeiIvPjxwYXRoIGZpbGw9IiMyNDIxNDUiIGQ9Ik02IDVoNHYxaDF2NGgtMXYxSDZ2LTFINVY2aDF6Ii8%2BPHBhdGggZmlsbD0iI2ZmZTI5NCIgZD0iTTYgNmgydjJINnoiLz48L3N2Zz4%3D" alt="主页浏览次数"></a>
 
 <p align="center">
   <a href="https://github.com/IsKenKenYa?tab=repositories&amp;sort=stargazers" title="按 Star 数浏览公开仓库"><img src="./assets/stats/overview.svg" width="380" alt="累计获得的 Star、公开提交次数和公开仓库总数"></a>
@@ -50,6 +50,7 @@ Windows 和 Mac 可以互相远程控制，也能传输文件、串流游戏。<
 <details>
 <summary>这些数字是怎么算的？</summary>
 
+- **主页浏览**从接入 [Hits.sh](https://hits.sh/github.com/IsKenKenYa/) 起按徽章请求计次，无法区分独立访客。刷新或查看同名仓库也可能计入，图片缓存会影响计数。
 - **Star 和仓库数**涵盖我名下的全部公开仓库。一个人给多个仓库点星会分别计数。
 - **公开提交**来自 GitHub [按作者检索的提交](https://github.com/search?q=author%3AIsKenKenYa+is%3Apublic&type=commits)，只统计能在默认分支上搜到的提交。
 - **语言分布**按公开非 Fork 仓库的代码字节数汇总，避免把上游的代码算进来。图中列出占比最高的六种语言。
