@@ -44,6 +44,7 @@ Windows 和 Mac 可以互相远程控制，也能传输文件、串流游戏。<
 <p align="center">
   <a href="https://github.com/IsKenKenYa?tab=repositories&amp;sort=stargazers" title="按 Star 数浏览公开仓库"><img src="./assets/stats/overview.svg" width="380" alt="累计获得的 Star、公开提交次数和公开仓库总数"></a>
   <a href="https://github.com/IsKenKenYa?tab=repositories&amp;type=source" title="浏览非 Fork 仓库"><img src="./assets/stats/languages.svg" width="380" alt="公开非 Fork 仓库的代码语言分布，按字节数计算"></a><br>
+  <img src="./assets/stats/streak.svg" width="764" alt="当前连续贡献天数、历史最长连续贡献天数及各自的起止日期"><br>
   <img src="./assets/stats/snake.svg" width="764" alt="像素贪吃蛇沿近一年的 GitHub 贡献日历吃掉亮格，再从右向左点亮整张图">
 </p>
 
@@ -54,9 +55,10 @@ Windows 和 Mac 可以互相远程控制，也能传输文件、串流游戏。<
 - **Star 和仓库数**涵盖我名下的全部公开仓库。一个人给多个仓库点星会分别计数。
 - **公开提交**来自 GitHub [按作者检索的提交](https://github.com/search?q=author%3AIsKenKenYa+is%3Apublic&type=commits)，只统计能在默认分支上搜到的提交。
 - **语言分布**按公开非 Fork 仓库的代码字节数汇总，避免把上游的代码算进来。图中列出占比最高的六种语言。
+- **连续贡献**从 2021 年注册起按公开日历逐天计算，跨年照常累计。若今天（北京时间）还没有贡献，暂时保留截至昨天的连续天数。
 - **贪吃蛇**吃掉的是近一年贡献日历中亮起的格子，每格代表一天。贡献还包括发起 PR、提交 Issue 等活动。
 
-[GitHub Actions](https://github.com/IsKenKenYa/IsKenKenYa/actions/workflows/profile-stats.yml) 每天检查一次，数据变化时更新[统计卡片](./scripts/update-stats.mjs)和[贪吃蛇动画](./scripts/contribution-snake.mjs)。
+[GitHub Actions](https://github.com/IsKenKenYa/IsKenKenYa/actions/workflows/profile-stats.yml) 每天检查一次，数据变化时更新[统计卡片](./scripts/update-stats.mjs)、[连续贡献](./scripts/contribution-streak.mjs)和[贪吃蛇动画](./scripts/contribution-snake.mjs)。
 
 </details>
 

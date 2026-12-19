@@ -1,7 +1,7 @@
 // Generate the profile animation with Node 22+. No browser or external packages required.
 import { writeFile } from 'node:fs/promises';
+import { owner, publicCalendar } from './contribution-calendar.mjs';
 
-const owner = 'IsKenKenYa';
 const pitch = 13.5;
 const stepMs = 66;
 const palette = ['#303458', '#6865c5', '#a58cff', '#6ecff7', '#77f5d1'];
@@ -10,14 +10,7 @@ async function calendar() {
   // Match what visitors see. The Actions token can see a slightly different
   // calendar, so use the API only if the public page or its markup changes.
   try {
-    const page = await fetch(`https://github.com/users/${owner}/contributions`, {
-      signal: AbortSignal.timeout(30000),
-    });
-    if (!page.ok) throw new Error(`Calendar HTTP ${page.status}`);
-    const html = await page.text();
-    const days = Array.from(html.matchAll(/<td\b[^>]*data-date="([\d-]+)"[^>]*data-level="(\d)"/g),
-      ([, date, level]) => ({ date, level: Number(level) }));
-    return grid(days);
+    return grid(await publicCalendar());
   } catch (error) {
     if (!process.env.GITHUB_TOKEN) throw error;
     console.warn('Falling back to the GitHub API:', error.message);
