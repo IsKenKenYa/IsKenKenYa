@@ -1,0 +1,36 @@
+name: Update profile statistics
+
+on:
+  schedule:
+    - cron: '17 22 * * *' # 06:17 in China
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update-stats.mjs
+      - .github/workflows/profile-stats.yml
+
+permissions:
+  contents: write
+
+concurrency: profile-statistics
+
+jobs:
+  refresh:
+    if: github.repository == 'IsKenKenYa/IsKenKenYa' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Generate cards from public data
+        run: node scripts/update-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish changed cards
+        run: |
+          git add -- assets/stats/overview.svg assets/stats/languages.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: 更新 GitHub 公开统计'
+          git push origin HEAD:main

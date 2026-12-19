@@ -39,6 +39,24 @@ Windows 和 Mac 可以互相远程控制，也能传输文件、串流游戏。<
 
 **更多开源项目**　[Commory · Android 通信记录本地备份](https://github.com/IsKenKenYa/Commory) · [KenKenSkills · AI 开发技能中文合集](https://github.com/IsKenKenYa/skills)
 
+## GitHub 统计
+
+<p align="center">
+  <a href="https://github.com/IsKenKenYa?tab=repositories&amp;sort=stargazers" title="按 Star 数浏览公开仓库"><img src="./assets/stats/overview.svg" width="380" alt="累计获得的 Star、公开提交次数和公开仓库总数"></a>
+  <a href="https://github.com/IsKenKenYa?tab=repositories&amp;type=source" title="浏览非 Fork 仓库"><img src="./assets/stats/languages.svg" width="380" alt="公开非 Fork 仓库的代码语言分布，按字节数计算"></a>
+</p>
+
+<details>
+<summary>这些数字是怎么算的？</summary>
+
+- **Star 和仓库数**涵盖我名下的全部公开仓库。一个人给多个仓库点星会分别计数。
+- **公开提交**来自 GitHub [按作者检索的提交](https://github.com/search?q=author%3AIsKenKenYa+is%3Apublic&type=commits)，只统计能在默认分支上搜到的提交。
+- **语言分布**按公开非 Fork 仓库的代码字节数汇总，避免把上游的代码算进来。图中列出占比最高的六种语言。
+
+[统计脚本](./scripts/update-stats.mjs) 每天通过 [GitHub Actions](https://github.com/IsKenKenYa/IsKenKenYa/actions/workflows/profile-stats.yml) 检查一次，数据变化时更新卡片。
+
+</details>
+
 ## 商业项目
 
 **[WoowuAgent](https://iskenkenya.github.io/projects/woowuagent/) · AI 创意工作台**<br>
