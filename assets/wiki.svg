@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 40 40">
+  <title>KenFutWiki</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#302058"/>
+      <stop offset="1" stop-color="#ff9976"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="40" height="40" rx="7"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h40v40H0z"/>
+    <path fill="#65336a" d="M0 29h3v-2h3v2h4v2h6v2h11v-3h4v-2h4v-3h3v2h2v13H0z"/>
+    <path fill="#171734" d="M0 32h5v2h6v1h15v-1h7v-2h4v-2h3v10H0z"/>
+    <path fill="#ffefba" d="M6 7h1v2h2v1H7v2H6v-2H4V9h2zM32 4h1v1h-1zM3 20h1v1H3zM36 13h1v1h-1zM12 4h1v1h-1zM34 30h1v1h-1zM6 32h2v1H6z"/>
+    <path fill="#241738" d="M4 16h12v1h8v-1h12v16H24v2h-8v-2H4z"/>
+    <path fill="#fc695c" d="M5 17h30v13H24v1h-2v1h-4v-1h-2v-1H5z"/>
+    <path fill="#f4ae6f" d="M7 14h10v1h6v-1h10v14h-8v1h-3v1h-4v-1h-3v-1H7z"/>
+    <path fill="#fff4c7" d="M7 12h7v1h3v1h2v13h-2v-1h-3v-1H7zM21 14h2v-1h3v-1h7v13h-7v1h-3v1h-2z"/>
+    <path fill="#e69875" d="M9 16h5v1H9zM9 19h7v1H9zM9 22h6v1H9zM24 16h6v1h-6zM24 19h6v1h-6z"/>
+    <path fill="#dd4366" d="M26 22h4v9h-1v-1h-2v1h-1z"/>
+    <path fill="#ffd076" d="M19 3h2v3h2v1h2v2h-2v1h-2v3h-2v-3h-2V9h-2V7h2V6h2z"/>
+    <path fill="#fffadc" d="M19 6h2v1h1v2h-1v1h-2V9h-1V7h1z"/>
+  </g>
+</svg>

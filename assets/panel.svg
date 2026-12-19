@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 40 40">
+  <title>KenPanel</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102950"/>
+      <stop offset="1" stop-color="#49c6ce"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="40" height="40" rx="7"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h40v40H0z"/>
+    <path fill="#245680" d="M0 29h3v-2h3v2h4v2h6v2h11v-3h4v-2h4v-3h3v2h2v13H0z"/>
+    <path fill="#171734" d="M0 32h5v2h6v1h15v-1h7v-2h4v-2h3v10H0z"/>
+    <path fill="#86ffed" d="M6 7h1v2h2v1H7v2H6v-2H4V9h2zM32 4h1v1h-1zM3 20h1v1H3zM36 13h1v1h-1zM12 4h1v1h-1zM34 30h1v1h-1zM6 32h2v1H6z"/>
+    <path fill="#102039" d="M7 12h2V9h3V7h16v2h3v3h2v18h-2v2H9v-2H7z"/>
+    <path fill="#80e0eb" d="M9 13v-2h2V9h18v2h2v2z"/>
+    <path fill="#3982bd" d="M9 13h22v17H9z"/>
+    <path fill="#bcffee" d="M9 13h22v6H9zM9 22h22v6H9z"/>
+    <path fill="#18345b" d="M11 14h18v4H11zM11 23h18v4H11z"/>
+    <path fill="#4892c3" d="M13 15h1v2h-1zM16 15h1v2h-1zM19 15h1v2h-1zM13 24h1v2h-1zM16 24h1v2h-1zM19 24h1v2h-1z"/>
+    <path fill="#70ffd1" d="M25 15h2v2h-2zM25 24h2v2h-2z"/>
+    <path fill="#fff4ae" d="M22 24h2v2h-2z"/>
+    <path fill="#d8fff5" d="M11 10h7v1h-7zM9 13h3v1H9zM9 22h3v1H9z"/>
+  </g>
+</svg>

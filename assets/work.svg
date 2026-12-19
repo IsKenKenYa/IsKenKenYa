@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 40 40">
+  <title>KenFutWork</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#381e51"/>
+      <stop offset="1" stop-color="#ff85b5"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="40" height="40" rx="7"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h40v40H0z"/>
+    <path fill="#913b78" d="M0 29h3v-2h3v2h4v2h6v2h11v-3h4v-2h4v-3h3v2h2v13H0z"/>
+    <path fill="#171734" d="M0 32h5v2h6v1h15v-1h7v-2h4v-2h3v10H0z"/>
+    <path fill="#ffdcbc" d="M6 7h1v2h2v1H7v2H6v-2H4V9h2zM32 4h1v1h-1zM3 20h1v1H3zM36 13h1v1h-1zM12 4h1v1h-1zM34 30h1v1h-1zM6 32h2v1H6z"/>
+    <path fill="#241636" d="M19 8h2v4h8v2h3v4h3v8h-3v3h-3v2H11v-2H8v-3H5v-8h3v-4h3v-2h8z"/>
+    <path fill="#f880a7" d="M6 20h3v5H6zM31 20h3v5h-3zM10 17h20v10h-2v2H12v-2h-2zM18 6h4v4h-4z"/>
+    <path fill="#fff3dc" d="M12 14h16v2h2v9h-2v2H12v-2h-2v-9h2z"/>
+    <path fill="#35224e" d="M14 17h12v1h2v6h-2v1H14v-1h-2v-6h2z"/>
+    <path fill="#80fdea" d="M15 19h2v3h-2zM23 19h2v3h-2zM19 22h2v1h-2z"/>
+    <path fill="#ff9eba" d="M14 22h2v1h-2zM24 22h2v1h-2z"/>
+    <path fill="#fff197" d="M19 5h2v1h1v2h-1v1h-2V8h-1V6h1z"/>
+  </g>
+</svg>
