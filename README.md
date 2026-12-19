@@ -15,19 +15,19 @@
 
 ## 开源作品
 
-<img align="left" src="./assets/wiki.svg" width="64" alt=""> **[KenFutWiki](https://github.com/IsKenKenYa/KenFutWiki) · AI 知识库**<br>
+**[<img align="left" src="./assets/wiki.svg" width="64" alt="">KenFutWiki](https://github.com/IsKenKenYa/KenFutWiki) · AI 知识库**<br>
 基于 [PandaWiki](https://github.com/chaitin/PandaWiki) 二次开发。读者能从 AI 回答跳回原文，管理员能按目录批量设置文档权限。<br>
 `Go` `Next.js` `React` · [通过 MCP 读写文档](https://github.com/IsKenKenYa/KenFutWiki/blob/main/docs/integrations/mcp-server.md)
 
-<img align="left" src="./assets/panel.svg" width="64" alt=""> **[KenPanel](https://github.com/IsKenKenYa/1Panel-Client) · 跨平台运维客户端**<br>
+**[<img align="left" src="./assets/panel.svg" width="64" alt="">KenPanel](https://github.com/IsKenKenYa/1Panel-Client) · 跨平台运维客户端**<br>
 在手机或电脑上查看多台服务器的负载、管理容器，支持 1Panel 和 DPanel。<br>
 `Flutter` `Dart` · [下载客户端](https://github.com/IsKenKenYa/1Panel-Client/releases)
 
-<img align="left" src="./assets/remote.svg" width="64" alt=""> **[KenFutRemote](https://github.com/IsKenKenYa/KenFutRemote) · 原生远程桌面**<br>
+**[<img align="left" src="./assets/remote.svg" width="64" alt="">KenFutRemote](https://github.com/IsKenKenYa/KenFutRemote) · 原生远程桌面**<br>
 Windows 和 Mac 可以互相远程控制，也能传输文件、串流游戏。<br>
 `Rust` `SwiftUI` `WinUI 3` · [架构设计](https://github.com/IsKenKenYa/KenFutRemote/blob/main/docs/architecture.md)
 
-<img align="left" src="./assets/work.svg" width="64" alt=""> **[KenFutWork](https://github.com/IsKenKenYa/KenFutWork) · AI 工作台**<br>
+**[<img align="left" src="./assets/work.svg" width="64" alt="">KenFutWork](https://github.com/IsKenKenYa/KenFutWork) · AI 工作台**<br>
 接入自己的模型，在项目目录里和 AI 一起写代码，或切到无限画布做设计。<br>
 `Next.js` `Fastify` `MCP` · [插件示例](https://github.com/IsKenKenYa/KenFutWork/tree/main/plugins/demo-panel)
 
